@@ -7,9 +7,14 @@ import { Component, OnInit } from '@angular/core';
 })
 export class NavbarComponent implements OnInit {
 
+  isShow : boolean = false;
   constructor() { }
 
   ngOnInit(): void {
+  }
+
+  onClick(event : Event) {
+    this.isShow = !this.isShow;
   }
 
 }
