@@ -1,0 +1,21 @@
+<div class="card shadow p-5">
+    <h2 class="text-center text-primary">
+        Preventing Double Click Directive.
+    </h2>
+
+    <div class="card-body">
+        <figure>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFHoLEIAImHRjDCUoohps6XWgwdY6YxfWZpMoAHpxTzw&s=10"
+                alt="AngularBookImage" title="AngularBookImage">
+        </figure>
+
+        <div class="text-center">
+            <h4 class="text-success">Available</h4>
+            <span>Price : {{500 | currency : 'INR'}}</span>
+        </div>
+
+        <div class="form-group text-center">
+            <button type="button" class="btn btn-sm btn-primary w-50 mt-3" appPreventDobuleClick>Order Now</button>
+        </div>
+    </div>
+</div>

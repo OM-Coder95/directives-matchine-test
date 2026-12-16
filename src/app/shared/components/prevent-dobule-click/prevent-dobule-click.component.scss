@@ -1,0 +1,12 @@
+figure {
+  width: 100%;
+  max-width: 250px;
+  height: 300px;
+}
+
+figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
